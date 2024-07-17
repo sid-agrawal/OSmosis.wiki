@@ -48,4 +48,5 @@ On the Odroid, by default, early-boot ELFLoader tries to load the sel4test-drive
 
 However, in our current setup, it is not enough, and the sel4test-driver image must be loaded at a much later address. See [elfloader-tool/src/common.c](https://github.com/sid-agrawal/seL4_tools/blob/7234614e99577f2030f8a71f7f5c8c1578eaf266/elfloader-tool/src/common.c#L34) for where to change this if it causes an issue down the line.
 
-
+# References to `GUEST_VCPU_ID`
+The GIC distributor region emulation is done per CPU. The current implementation assumes the guest does not have `SMP` enabled, and has references to `GUEST_VCPU_ID` floating around, which is just for convenience, as an index to the first (and only) virtual CPU. 
