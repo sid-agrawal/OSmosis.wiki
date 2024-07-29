@@ -1,0 +1,3 @@
+## Garbage Accumulation
+We have tried to eliminate garbage accumulation for long term use of the system. This section contains any known sources of garbage.
+- ASID Pools: It is not possible to "free" or unassign an ASID from a VSpace. If the system continually creates VSpaces, it will need to allocate new ASID Pools to accomodate them. We could create up to 128 (for aarch64) ASID pools, each of them taking a 4K page of memory. If the VSpaces are being destroyed as well, some of these pools will become unused. We would need to introduce some reference tracking to identify when an ASID Pool can be destroyed.
