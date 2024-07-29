@@ -6,6 +6,7 @@ To start, we will look at the following papers:
 * [LXFI - SOSP 2011](https://people.csail.mit.edu/nickolai/papers/mao-lxfi.pdf)
 * [LXD - ATC 2019](https://www.usenix.org/system/files/atc19-narayanan.pdf)
 * [LVD - VEE 2020](https://dl.acm.org/doi/pdf/10.1145/3381052.3381328)
+* [Readleaf - OSDI 2020](https://www.usenix.org/conference/osdi20/presentation/narayanan-vikram)
 * [IskiOS - RAID 2021](https://dl.acm.org/doi/pdf/10.1145/3471621.3471849)
 * [KSplit - OSID 2022](https://www.usenix.org/system/files/osdi22-huang-yongzhe.pdf)
 
