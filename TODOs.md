@@ -1,5 +1,6 @@
-As we cross off these TODOs, each one should become its own page
+As we cross off these TODOs, each one should become its page
 
+# Modeling TODOs
 ## Model Intra-kernel Compartmentalization
 To start, we will look at the following papers:
 
@@ -19,17 +20,21 @@ To start off, we will model
 * MTE
 * CHERI
 
-This relates to the previous task too
+This relates to the previous task, too
 
 ## Model multiple VMM types
-To start off, we will model
+To start, we will model
 
-* OSmosis's VMM which is built on top of the microkit VMM
+* OSmosis's VMM, which is built on top of the microkit VMM
 * KVM
 * Xen
+* Light VM
 
+## Model Devices and drivers
+To start, we will model sDDF
 
-## Model Devices, and drivers
-To start off, we will model sDDF
+## Communication Paragigms
 
+* Pipes: i.e., via a third PD
+* Shared Memory: w/o the intervention of a third PD
 
